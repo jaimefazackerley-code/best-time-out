@@ -1,5 +1,13 @@
 # Change log
 
+## 19.1 (26 December 2026)
+
+Scoring is unchanged.
+
+- Change activity and trip length from Summary and 24 hours, in a small panel that updates the page behind it.
+- Trip now lists your choices first and the result below.
+- Start time has three options: Now, Find best and Choose time. The one in use is highlighted.
+
 ## 19.0 (26 December 2026)
 
 Best Time Out can now be installed as an app. Scores, pages and saved data are unchanged.

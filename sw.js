@@ -3,7 +3,7 @@
 // For each release, change VERSION here and the version in index.html's <title> to the same number.
 // The app is one self-contained page, so that page is the only thing saved. Forecasts and settings
 // live in localStorage, which this file never touches. Other requests (weather, search, map) are ignored.
-const VERSION = '19.0';
+const VERSION = '19.1';
 const PREFIX = 'best-time-out/app-';
 const CACHE = PREFIX + VERSION;
 const PAGE = self.registration.scope;
